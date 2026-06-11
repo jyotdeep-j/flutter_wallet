@@ -1,0 +1,4 @@
+# Rename this file to "local.properties" and set your paths.
+# `flutter run` / `flutter create .` usually generate this automatically.
+sdk.dir=/Users/YOUR_NAME/Library/Android/sdk
+flutter.sdk=/Users/YOUR_NAME/development/flutter
